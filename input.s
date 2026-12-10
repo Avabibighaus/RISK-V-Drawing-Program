@@ -30,9 +30,6 @@ main:
     jal ra, clear_screen
 
 loop:
-    # Mirror switches to LEDs
-    lw   t0, SW(s0)
-    sw   t0, LED(s0)
 
     # Read a key; 0 means no key is waiting
     lw   t0, KEYHIT(s0)
