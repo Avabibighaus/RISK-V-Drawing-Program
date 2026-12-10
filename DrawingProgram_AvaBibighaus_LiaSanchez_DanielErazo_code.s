@@ -19,8 +19,6 @@
 .equ CLEAR,   0x2100100c
 .equ PRESENT, 0x21001008
 .equ DEV,     0x40000000
-.equ LED,     0x00
-.equ SW,      0x04
 .equ KEYHIT,  0x2c
 .equ WIDTH,   192
 .equ HEIGHT,  144
@@ -48,10 +46,6 @@ main:
     jal ra, clear_screen
 
 loop:
-    # Mirror switches to LEDs
-    lw   t0, SW(s0)
-    sw   t0, LED(s0)
-
     # Read a key; 0 means no key is waiting
     lw   t0, KEYHIT(s0)
     beqz t0, loop
