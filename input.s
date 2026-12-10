@@ -1,8 +1,6 @@
 .equ CLEAR,   0x2100100c
 .equ PRESENT, 0x21001008
 .equ DEV,     0x40000000
-.equ LED,     0x00
-.equ SW,      0x04
 .equ KEYHIT,  0x2c
 .equ WIDTH,   192
 .equ HEIGHT,  144
